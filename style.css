@@ -1,0 +1,139 @@
+body {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #1e3a8a;
+}
+
+
+button:hover {
+    background-color: #1d4ed8;
+}
+button {
+    padding: 12px 20px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#prevButton {
+    background-color: #6c757d;
+    color: white;
+}
+
+#nextButton {
+    background-color: #007bff;
+    color: white;
+}
+
+.progreso-container {
+    width: 80%;
+    height: 20px;
+    background-color: #ddd;
+    margin: 20px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.progreso {
+    height: 100%;
+    width: 0%;
+    background-color: #007bff;
+    transition: width 0.3s ease;
+}
+
+#porcentaje {
+    text-align: center;
+    font-weight: bold;
+}
+
+#houseImage {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+#mapa {
+    margin: 20px auto;
+    padding: 15px;
+    width: 300px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+#mapa button {
+    display: block;
+    width: 100%;
+    margin: 5px 0;
+    padding: 8px;
+    border: none;
+    border-radius: 6px;
+    background-color: #f1f1f1;
+    cursor: pointer;
+    text-align: left;
+}
+
+#mapa button:hover {
+    background-color: #dbeafe;
+}
+
+.contenedor-imagen {
+    position: relative;
+    display: inline-block;
+}
+
+#puntoInteractivo {
+    position: absolute;
+    top: 55%;
+    left: 32%;
+    transform: translate(-50%, -50%);
+    font-size: 30px;
+    cursor: pointer;
+    background-color: #007bff;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    box-shadow: 0 0 15px rgba(0, 123, 255, 0.6);
+}
+
+.flecha-cocina {
+    position:absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 30px;
+    background-color: #007bff;
+    color: white;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+#flechaSalaCocina {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background-color: #007bff;
+    color: white;
+    border: 3px solid white;
+    border-radius: 50%;
+    width: 65px;
+    height: 65px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 10;
+    margin: 0;
+    padding: 0;
+}

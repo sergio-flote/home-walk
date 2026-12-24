@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Walk</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Home Walk</h1>
+
+    <h2>Casa en venta</h2>
+
+    <p>Precio: $2,500,000 MXN</p>
+
+    <div class="contenedor-imagen">
+
+    <img
+    id="houseImage"
+    src="Imagenes/casa.jpeg"
+    alt="Casa en venta">
+
+  <button
+    id="puntoInteractivo"
+    onclick="irAHabitacion(1)">
+    🚪
+</button>
+
+  <button
+    id="flechaSalaCocina"
+    onclick="irAHabitacion(2)"
+    style="display: none;">
+    ⬇️
+</button>
+
+</div>
+
+    <h3 id="roomName">Entrada principal</h3>
+    <p id="roomCounter"><</p>
+    <p id="ubicacion"></p>
+    <p id="descripcion"></p>
+    <div id="mapa"></div>
+    <div id="conexiones"></div>
+    <h3>🏠 Recorrido</h3>
+
+    <button onclick="irAHabitacion(0)">Entrada principal</button>
+    <button onclick="irAHabitacion(1)">Sala</button>
+    <button onclick="irAHabitacion(2)">Cocina</button>
+    <button onclick="irAHabitacion(3)">Comedor</button>
+    <button onclick="irAHabitacion(4)">Bano</button>
+    <button onclick="irAHabitacion(5)">Escaleras</button>
+</div>
+
+    <button id="prevButton">⬅ Anterior</button>
+    <button id="nextButton">Siguiente ➡</button>
+    <button id="fullscreenButton">🔍 pantalla completa</button>
+    <div class="progreso-container">
+    <div id="progreso" class="progreso"></div>
+</div>
+
+<p id="porcentaje">0%</p>
+    <script src="script.js"></script>
+</body>
+</html>
